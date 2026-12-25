@@ -1,0 +1,8 @@
+# Databricks Genie & Ontology (January 2027 edition) by Khokan Sarkar
+# Section 2.5, "Formal ontologies in one page" (part 4 of 4)
+# As printed in the book. Corrections, if any, are listed in ERRATA.md.
+
+nw:ElectricCar a skos:Concept ;
+  skos:prefLabel "Electric car"@en ;
+  skos:altLabel  "EV"@en ;
+  skos:broader   nw:Car .

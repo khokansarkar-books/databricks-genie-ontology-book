@@ -1,0 +1,17 @@
+# Databricks Genie & Ontology (January 2027 edition) by Khokan Sarkar
+# Section 8.3, "Agent metadata: the words people use"
+# As printed in the book. Corrections, if any, are listed in ERRATA.md.
+
+- name: Contract Revenue
+  expr: SUM(source.amount_net)
+  comment: "Invoiced amount net of credits, in GBP (rule R4). Owner: Finance."
+  display_name: 'Contract Revenue (GBP)'
+  synonyms: ['revenue', 'sales revenue', 'turnover', 'billings', 'net invoiced']
+  format:
+    type: currency
+    currency_code: GBP
+
+- name: Region
+  expr: customer.region_id
+  display_name: 'Sales Region'
+  synonyms: ['territory', 'area', 'sales area']

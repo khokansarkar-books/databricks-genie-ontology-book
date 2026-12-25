@@ -1,0 +1,28 @@
+# Databricks Genie & Ontology (January 2027 edition) by Khokan Sarkar
+# Section 3.5, "Versioning the model like code"
+# As printed in the book. Corrections, if any, are listed in ERRATA.md.
+
+concept: Customer
+version: 1.2.0
+domain: Sales
+owner: sales-data-owners@northwind.example
+definition: >
+  A business or person that has signed at least one contract
+  with Northwind. One customer per legal entity, identified by tax ID.
+synonyms: [client, lessee, account]
+standard_alignment: ["schema:Organization", "schema:Person"]
+attributes:
+  - name: tax_id
+    type: string
+    required: true
+  - name: is_test_account
+    type: boolean
+relationships:
+  - verb: signs
+    target: Contract
+    cardinality: one-to-many
+  - verb: is_located_in
+    target: Region
+    cardinality: many-to-one
+rules: [R2_active_customer, R3_test_accounts]
+competency_questions: [CQ1, CQ3, CQ5]

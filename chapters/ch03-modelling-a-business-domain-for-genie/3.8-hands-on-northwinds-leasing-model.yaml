@@ -1,0 +1,11 @@
+# Databricks Genie & Ontology (January 2027 edition) by Khokan Sarkar
+# Section 3.8, "Hands-on: Northwind's leasing model"
+# As printed in the book. Corrections, if any, are listed in ERRATA.md.
+
+- id: CQ1
+  question: How many active customers did we have in each region last quarter?
+  domains: [Sales, Finance]
+  check_owner: finance-reporting@northwind.example
+  expected:
+    period: 2026-Q3
+    North: 9115

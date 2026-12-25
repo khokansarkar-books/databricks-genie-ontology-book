@@ -1,0 +1,7 @@
+# Databricks Genie & Ontology (January 2027 edition) by Khokan Sarkar
+# Section 2.5, "Formal ontologies in one page" (part 3 of 4)
+# As printed in the book. Corrections, if any, are listed in ERRATA.md.
+
+nw:ContractShape a sh:NodeShape ;
+  sh:targetClass nw:Contract ;
+  sh:property [ sh:path nw:covers ; sh:class nw:Vehicle ; sh:minCount 1 ] .

@@ -1,0 +1,9 @@
+# Databricks Genie & Ontology (January 2027 edition) by Khokan Sarkar
+# Section B.5, "Window measures"
+# As printed in the book. Corrections, if any, are listed in ERRATA.md.
+
+- name: <Measure Name> Trailing 3 Months
+  expr: SUM(source.amount_net)
+  window:
+    - order: <field used for ordering, such as Invoice Month>
+      range: trailing 3 month      # or: cumulative, all

@@ -1,0 +1,6 @@
+# Databricks Genie & Ontology (January 2027 edition) by Khokan Sarkar
+# Section 2.5, "Formal ontologies in one page" (part 2 of 4)
+# As printed in the book. Corrections, if any, are listed in ERRATA.md.
+
+nw:FleetCustomer rdfs:subClassOf  nw:Customer .
+nw:Car           owl:disjointWith nw:Van .
