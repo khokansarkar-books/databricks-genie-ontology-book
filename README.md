@@ -86,6 +86,12 @@ DROP CATALOG IF EXISTS northwind_prod CASCADE;
 
 Delete any Genie Agents you created for the exercises from the Genie page.
 
+## Enjoying the book?
+
+If this book or its code helped you, please consider leaving a short, honest review on Amazon. Reviews help other engineers find the book and help keep the series up to date.
+
+**[Write a review on Amazon](https://www.amazon.com/review/create-review?asin=B0HSLNZZGW)** · ⭐ Star this repository on GitHub
+
 ## Also in The Databricks Data and AI Engineering Series
 
 - [Databricks for Data Engineers](https://www.amazon.com/dp/B0HRVF55LK): building, deploying and running data pipelines on the lakehouse
